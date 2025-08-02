@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 250vh;
+}
+.card{
+    border-radius: 10px;
+}
+.card .collapse-header .collapse-link{
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: 600;
+    color: black;
+    padding: 15px;
+    transition: 0.5s;
+}
+.card .collapse-header .collapse-link:hover{
+    color: rgba(10, 92, 10, 0.733);
+    
+}
+.card .collapse-contact{
+    list-style-type: none;
+}
+
+.card .collapse-contact .collapse-item{
+    display: flex;
+    padding-right: 20px;
+}
+.collapse-contact .collapse-item .collapse-icon i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    background-color: #ddd;
+    font-size: 22px;
+    
+}
+.collapse-contact .collapse-item .collapse-icon{
+    position: relative;
+}
+.collapse-contact .collapse-item .collapse-icon::before{
+    content: "";
+    width: 1px;
+    height: 50px;
+    border: 1px solid #ddd;
+    position: absolute;
+    top: 53px;
+    left: 50%;
+    
+}
+.collapse-contact .collapse-item .collapse-body .collapse-description p{
+    max-width: 580px;
+    font-size: 18px;
+}
